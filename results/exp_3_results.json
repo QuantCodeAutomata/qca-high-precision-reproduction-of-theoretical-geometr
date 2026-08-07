@@ -1,0 +1,22 @@
+{
+  "n_days": 300,
+  "train_days": 240,
+  "test_days": 60,
+  "q": 5,
+  "n_scenarios_m1": 500,
+  "n_scenarios_m2": 100,
+  "n_boundary_days": 6,
+  "n_interior_days": 30,
+  "ess_inf_g_mean": 0.40783317821866466,
+  "violation_rates": {
+    "m1_butterfly_boundary": 0.0,
+    "m1_butterfly_interior": 0.0,
+    "m2_butterfly_boundary": 0.0,
+    "m2_butterfly_interior": 0.0,
+    "m1_calendar_boundary": 0.0,
+    "m2_calendar_boundary": 0.0
+  },
+  "h1_accepted": false,
+  "h2_accepted": false,
+  "elapsed_seconds": 24.43
+}

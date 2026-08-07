@@ -1,0 +1,13 @@
+{
+  "n_days": 200,
+  "n_scenarios": 20,
+  "n_test_days": 8,
+  "q": 5,
+  "tau_grid_n": 7,
+  "m1_tv_infeasible_rate": 0.0,
+  "m3_price_infeasible_rate": 0.0,
+  "m1_butterfly_rate_tv": 0.0,
+  "m3_calendar_rate_price": 0.0,
+  "m3_exact_feasibility": true,
+  "elapsed_seconds": 49.1
+}

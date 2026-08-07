@@ -1,0 +1,23 @@
+{
+  "experiment": "exp_7",
+  "h6_test": {
+    "m8_rmse_calm": 0.01917694875111216,
+    "m8_ablation_rmse_calm": 0.019176257187602012,
+    "rmse_reduction_calm_pct": -0.00360635291520755,
+    "m8_rmse_stress": 0.06873396406903233,
+    "m8_ablation_rmse_stress": 0.06873327727708856,
+    "rmse_reduction_stress_pct": -0.000999213148233122,
+    "h6_passes": false
+  },
+  "arbitrage_integrity": {
+    "m8_mean_viol_calm": 0.0,
+    "m8_mean_viol_stress": 0.0
+  },
+  "configuration": {
+    "depth": 2,
+    "lambda": 0.1,
+    "n_anchors": 10,
+    "train_days": 150,
+    "seed": 42
+  }
+}

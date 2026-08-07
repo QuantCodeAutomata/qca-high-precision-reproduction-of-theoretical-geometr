@@ -1,0 +1,23 @@
+{
+  "experiment": "exp_6",
+  "M6": {
+    "model": "M6_NeuralSDE",
+    "mean_floor_viol_freq": 0.9981666666666666,
+    "mean_calendar_viol_freq": 1.0,
+    "mean_sobolev_rmse": 0.07372008713151766,
+    "n_test_days": 60,
+    "n_scenarios": 200
+  },
+  "M7": {
+    "model": "M7_GenerativeSimulator",
+    "mean_floor_viol_freq": 0.0005,
+    "mean_calendar_viol_freq": 0.0,
+    "mean_sobolev_rmse": 0.00044672333466733134,
+    "n_test_days": 60,
+    "n_scenarios": 200
+  },
+  "comparison": {
+    "M6_better_floor": false,
+    "M6_better_calendar": false
+  }
+}

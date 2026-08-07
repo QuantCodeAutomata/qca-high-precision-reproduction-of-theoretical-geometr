@@ -1,0 +1,91 @@
+{
+  "experiment": "exp_9",
+  "h4_overall": true,
+  "h4_votes": [
+    true,
+    true,
+    true
+  ],
+  "books": {
+    "book_0": {
+      "book_idx": 0,
+      "unhedged_pnl_var": 8.151064295515001e-06,
+      "field_hedge_pnl_var": 4.551967479821682e-08,
+      "bucket_hedge_pnl_var": 0.0001271831098033901,
+      "variance_reduction_field_vs_bucket": 15.59766552214315,
+      "theoretical_lower_bound": 5.931690865226384e-07,
+      "realized_to_lb_ratio": 0.005000813710585383,
+      "passes_h4": true,
+      "field_weights": [
+        0.15423496077615614,
+        0.17363354306982062,
+        0.2025528415984123,
+        0.24305969022515045,
+        0.34466342240012116
+      ],
+      "bucket_weights": [
+        1.0661474185933888,
+        1.1602549858953475,
+        1.262189358905077,
+        1.2878502684652513,
+        1.0258644254910874
+      ]
+    },
+    "book_1": {
+      "book_idx": 1,
+      "unhedged_pnl_var": 2.901206210868083e-06,
+      "field_hedge_pnl_var": 8.584359497955514e-09,
+      "bucket_hedge_pnl_var": 4.4824179524410335e-05,
+      "variance_reduction_field_vs_bucket": 15.447223141122315,
+      "theoretical_lower_bound": 1.9348330161609219e-07,
+      "realized_to_lb_ratio": 0.002683804938770438,
+      "passes_h4": true,
+      "field_weights": [
+        0.17226970982363282,
+        0.15027228821573174,
+        0.12513229745448878,
+        0.10602943748571783,
+        0.1153913924348137
+      ],
+      "bucket_weights": [
+        0.6495613390281929,
+        0.7003629820424251,
+        0.7515467013336733,
+        0.7552390496023493,
+        0.5945288531315215
+      ]
+    },
+    "book_2": {
+      "book_idx": 2,
+      "unhedged_pnl_var": 1.06707734133137e-05,
+      "field_hedge_pnl_var": 9.496523959059528e-08,
+      "bucket_hedge_pnl_var": 0.0001658165099483197,
+      "variance_reduction_field_vs_bucket": 15.530414034614195,
+      "theoretical_lower_bound": 8.433283584359685e-07,
+      "realized_to_lb_ratio": 0.007955991695490076,
+      "passes_h4": true,
+      "field_weights": [
+        0.14763953809257424,
+        0.181594495467664,
+        0.22951752076165355,
+        0.29096628325744084,
+        0.4249153115412549
+      ],
+      "bucket_weights": [
+        1.2112781147292562,
+        1.3204987023574748,
+        1.4401572013965662,
+        1.4735192586120283,
+        1.176255298739672
+      ]
+    }
+  },
+  "configuration": {
+    "n_days": 500,
+    "train_days": 375,
+    "n_books": 3,
+    "n_instruments": 5,
+    "regularisation": 1e-06,
+    "seed": 42
+  }
+}

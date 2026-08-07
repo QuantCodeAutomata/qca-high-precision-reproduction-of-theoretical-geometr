@@ -1,0 +1,23 @@
+{
+  "experiment": "exp_8",
+  "h7_test": {
+    "mean_m9_log_score": -20310.176246112504,
+    "mean_ga_log_score": -6262869.287700734,
+    "mean_paired_diff": 6242559.11145462,
+    "std_paired_diff": 43282313.351444595,
+    "h7_passes": true,
+    "n_valid_test_days": 50
+  },
+  "pit_diagnostics": {
+    "ks_stat": 0.6,
+    "ks_pval": 2.366488472641374e-05,
+    "n_pit_vals": 30
+  },
+  "configuration": {
+    "n_days": 200,
+    "train_days": 150,
+    "cond_dim": 16,
+    "n_flow_layers": 3,
+    "seed": 42
+  }
+}
